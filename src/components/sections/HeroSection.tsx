@@ -726,7 +726,8 @@ export const HeroSection: React.FC = () => {
 
           {/* DOWNLOAD RESUME */}
           <a
-            href="/assets/resume/Divakaran_AP_Resume.pdf"
+            href="/DivakaranAP.pdf"
+            download="DivakaranAP.pdf"
             target="_blank"
             rel="noopener noreferrer"
             style={{

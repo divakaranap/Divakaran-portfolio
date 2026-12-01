@@ -477,7 +477,7 @@ export const ResumeSection: React.FC = () => {
                   marginBottom: '1.75rem',
                 }}
               >
-                Get immediate access to the full 2-page PDF document formatted for ATS scanning and technical interviews.
+                Get immediate access to the full ATS-optimized PDF document formatted for technical review and interviews.
               </p>
 
               {/* Large Centered CTA Button */}

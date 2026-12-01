@@ -163,7 +163,7 @@ export const DivaAI: React.FC = () => {
       q.includes('pdf') ||
       q.includes('download')
     ) {
-      return `You can download Divakaran's official ATS-optimized resume directly from the Resume section, or access it at /assets/resume/Divakaran_AP_Resume.pdf. It highlights his 8.41 CGPA, 2 industrial internships, and 12+ AI/ML projects!`
+      return `You can download Divakaran's official ATS-optimized resume directly from the Resume section, or access it at /DivakaranAP.pdf. It highlights his 8.41 CGPA, 2 industrial internships, and AI/ML & Agentic AI projects!`
     }
 
     if (
